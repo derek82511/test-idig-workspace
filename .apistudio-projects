@@ -12,20 +12,8 @@ projects:
       - llm-proxy
       - ai
     lastUpdated: 1797850769722
-  Interact_GW_Weather_MCP_Server:
-    id: PI9nCV7P
-    description: >-
-      MCP Server connection on DataPower Nano Gateway exposing Singapore Weather
-      API tools for real-time air temperature readings from NEA weather
-      stations, with quota and telemetry policies.
-    tags:
-      - DataPower Nano Gateway
-      - mcp-server
-      - weather-api
-      - ai
-    lastUpdated: 1797850782113
   test:
     id: 4ndaPyiC
     description: ''
     tags: []
-    lastUpdated: 1797913514359
+    lastUpdated: 1797914372961
