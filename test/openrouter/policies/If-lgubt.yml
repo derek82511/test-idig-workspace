@@ -1,0 +1,15 @@
+kind: If
+apiVersion: api.ibm.com/v1
+metadata:
+  name: If-lgubt
+  namespace: test
+  version: 1.0.0
+  tags: []
+  domain: ai-platform
+  labels:
+    gatewayTypes:
+      - nano
+spec:
+  condition: ($pathParameter('a_model_id'))
+  execute:
+    - $ref: test:Set-lgubt:1.0.0
