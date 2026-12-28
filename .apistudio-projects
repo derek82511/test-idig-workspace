@@ -5,4 +5,11 @@ projects:
     tags:
       - IDIG
       - practice
-    lastUpdated: 1798451826476
+    lastUpdated: 1798451836505
+  lab02:
+    id: A2z0Fq0f
+    description: 02　個資遮罩與拒絕 · lab02-pii-redaction
+    tags:
+      - IDIG
+      - practice
+    lastUpdated: 1798451840358
