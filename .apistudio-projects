@@ -117,4 +117,11 @@ projects:
     tags:
       - IDIG
       - practice
-    lastUpdated: 1798452030566
+    lastUpdated: 1798452039475
+  lab12:
+    id: HdSgQ6cv
+    description: 12　外部政策服務 · lab12-delegation-service
+    tags:
+      - IDIG
+      - practice
+    lastUpdated: 1798452043426
