@@ -1,0 +1,35 @@
+kind: LLMRouter
+apiVersion: api.ibm.com/v1
+metadata:
+  name: lab06b-llmrouter
+  namespace: lab06b
+  version: 1.0.0
+  domain: ai-platform
+  labels:
+    gatewayTypes:
+      - nano
+spec:
+  models:
+    - name: lab-fast
+      targets:
+        - target: lab-provider.primary.lab-fast
+    - name: lab-mid
+      targets:
+        - target: lab-provider.primary.lab-mid
+    - name: lab-pro
+      targets:
+        - target: lab-provider.primary.lab-pro
+  strategy: simpleShuffle
+  numRetries: 3
+  allowedFails: 3
+  cooldownTimeSecs: 5
+  streaming: false
+  adaptive:
+    tiers:
+      fast: lab-fast
+      mid: lab-mid
+      strong: lab-pro
+    learning: true
+    taskBoundary:
+      everyN:
+        'n': 5
