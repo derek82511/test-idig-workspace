@@ -82,4 +82,11 @@ projects:
     tags:
       - IDIG
       - practice
-    lastUpdated: 1798451969319
+    lastUpdated: 1798451977617
+  lab07b:
+    id: O4Ufp1A8
+    description: 07　負載平衡與容錯 · lab07b-llm-failover
+    tags:
+      - IDIG
+      - practice
+    lastUpdated: 1798451981628
