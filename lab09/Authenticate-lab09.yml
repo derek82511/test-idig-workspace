@@ -1,0 +1,14 @@
+kind: Authenticate
+apiVersion: api.ibm.com/v1
+metadata:
+  name: lab09-authenticate
+  namespace: lab09
+  version: 1.0.0
+  domain: mcp
+  labels:
+    gatewayTypes:
+      - nano
+spec:
+  namespace: client
+  operation:
+    subscription: {}

@@ -1,0 +1,25 @@
+kind: MCPInvoke
+apiVersion: api.ibm.com/v1
+metadata:
+  name: lab09-mcpinvoke
+  namespace: lab09
+  version: 1.0.0
+  domain: mcp
+  labels:
+    gatewayTypes:
+      - nano
+spec:
+  input: request
+  endpoint:
+    httpSse:
+      serverUrl:
+        plain:
+          value: https://practice-backend.idig.svc:8443/mcp
+      timeout: 30
+      tlsClientProfile: lab-tls:1.0.0
+    primitive:
+      tool:
+        name:
+          plain:
+            value: getRates
+        output: response

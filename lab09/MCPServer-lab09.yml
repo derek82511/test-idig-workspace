@@ -1,0 +1,19 @@
+kind: MCPServer
+apiVersion: api.ibm.com/v1
+metadata:
+  name: lab09-external-mcp
+  namespace: lab09
+  version: 1.0.0
+  domain: mcp
+  labels:
+    origin: mcp-mcp
+spec:
+  title: lab09-external-mcp
+  protocolVersion: V2025_11_25
+  policy-sequence:
+    - $ref: lab09:lab09-freeflowpolicysequence:1.0.0
+  capabilities:
+    tools:
+      - $ref: lab09:lab09-mcptools:1.0.0
+  plans:
+    - $ref: lab09:lab09-plan:1.0.0

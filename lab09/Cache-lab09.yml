@@ -1,0 +1,22 @@
+kind: Cache
+apiVersion: api.ibm.com/v1
+metadata:
+  name: lab09-cache
+  namespace: lab09
+  version: 1.0.0
+  domain: mcp
+  labels:
+    gatewayTypes:
+      - nano
+spec:
+  inputs:
+    - messageBody:
+        name: request
+  outputs:
+    - message:
+        name: response
+  expire:
+    static:
+      seconds: 15
+  execute:
+    - $ref: lab09:lab09-mcpinvoke:1.0.0
