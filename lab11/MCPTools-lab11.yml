@@ -1,0 +1,15 @@
+kind: MCPTools
+apiVersion: api.ibm.com/v1
+metadata:
+  name: lab11-mcptools
+  namespace: lab11
+  version: 1.0.0
+  domain: mcp
+spec:
+  tools:
+    - name: getRates
+      title: getRates
+      description: getRates
+      inputSchema:
+        type: object
+        properties: {}

@@ -1,0 +1,19 @@
+kind: MCPServer
+apiVersion: api.ibm.com/v1
+metadata:
+  name: lab11-oauth-token-exchange
+  namespace: lab11
+  version: 1.0.0
+  domain: mcp
+  labels:
+    origin: mcp-mcp
+spec:
+  title: lab11-oauth-token-exchange
+  protocolVersion: V2025_11_25
+  policy-sequence:
+    - $ref: lab11:lab11-freeflowpolicysequence:1.0.0
+  capabilities:
+    tools:
+      - $ref: lab11:lab11-mcptools:1.0.0
+  plans:
+    - $ref: lab11:lab11-plan:1.0.0

@@ -1,0 +1,18 @@
+kind: FreeFlowPolicySequence
+apiVersion: api.ibm.com/v1
+metadata:
+  name: lab11-freeflowpolicysequence
+  namespace: lab11
+  version: 1.0.0
+  domain: mcp
+  labels:
+    gatewayTypes:
+      - nano
+spec:
+  main:
+    - $ref: lab11:lab11-extractidentity:1.0.0
+    - $ref: lab11:lab11-authenticate:1.0.0
+    - $ref: lab11:lab11-tokenexchange:1.0.0
+    - $ref: lab11:lab11-mcpinvoke:1.0.0
+  monitoring:
+    $ref: lab11:lab11-telemetry:1.0.0

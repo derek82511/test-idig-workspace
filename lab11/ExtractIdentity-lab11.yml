@@ -1,0 +1,16 @@
+kind: ExtractIdentity
+apiVersion: api.ibm.com/v1
+metadata:
+  name: lab11-extractidentity
+  namespace: lab11
+  version: 1.0.0
+  domain: mcp
+  labels:
+    gatewayTypes:
+      - nano
+spec:
+  credentialType:
+    oauth2:
+      httpHeader:
+        name: Authorization
+  namespace: client

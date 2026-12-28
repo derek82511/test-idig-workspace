@@ -1,0 +1,12 @@
+kind: Plan
+apiVersion: api.ibm.com/v1
+metadata:
+  name: lab11-plan
+  namespace: lab11
+  version: 1.0.0
+  domain: mcp
+spec:
+  qos:
+    withQuota:
+      plan-p8h0y-limit:
+        - $ref: lab11:lab11-quota:1.0.0
