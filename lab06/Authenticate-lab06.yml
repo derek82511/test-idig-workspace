@@ -1,0 +1,14 @@
+kind: Authenticate
+apiVersion: api.ibm.com/v1
+metadata:
+  name: lab06-authenticate
+  namespace: lab06
+  version: 1.0.0
+  domain: ai-platform
+  labels:
+    gatewayTypes:
+      - nano
+spec:
+  namespace: client
+  operation:
+    subscription: {}

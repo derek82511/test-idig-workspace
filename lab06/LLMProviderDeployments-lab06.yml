@@ -1,0 +1,37 @@
+kind: LLMProviderDeployments
+apiVersion: api.ibm.com/v1
+metadata:
+  name: lab06-llmproviderdeployments
+  namespace: lab06
+  version: 1.0.0
+  domain: ai-platform
+  labels:
+    gatewayTypes:
+      - nano
+spec:
+  name: lab-provider
+  provider: lab:lab-provider:1.0.0
+  deployments:
+    - name: primary
+      models:
+        - providerModel: lab-fast
+          capabilities:
+            - chat
+          timeoutMs: 30000
+          pricing:
+            inputPerMillion: 1
+            outputPerMillion: 1
+        - providerModel: lab-mid
+          capabilities:
+            - chat
+          timeoutMs: 30000
+          pricing:
+            inputPerMillion: 1
+            outputPerMillion: 1
+        - providerModel: lab-pro
+          capabilities:
+            - chat
+          timeoutMs: 30000
+          pricing:
+            inputPerMillion: 1
+            outputPerMillion: 1

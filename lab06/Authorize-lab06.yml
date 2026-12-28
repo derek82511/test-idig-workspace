@@ -1,0 +1,14 @@
+kind: Authorize
+apiVersion: api.ibm.com/v1
+metadata:
+  name: lab06-authorize
+  namespace: lab06
+  version: 1.0.0
+  domain: ai-platform
+  labels:
+    gatewayTypes:
+      - nano
+spec:
+  operation:
+    subscription: {}
+  namespace: client
