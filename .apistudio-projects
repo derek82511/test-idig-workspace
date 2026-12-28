@@ -89,4 +89,11 @@ projects:
     tags:
       - IDIG
       - practice
-    lastUpdated: 1798451981628
+    lastUpdated: 1798451989998
+  lab08:
+    id: gxyOZ3Bj
+    description: 08　REST 轉 MCP · lab08-rest-to-mcp
+    tags:
+      - IDIG
+      - practice
+    lastUpdated: 1798451993669
