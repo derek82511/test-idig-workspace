@@ -33,4 +33,11 @@ projects:
     tags:
       - IDIG
       - practice
-    lastUpdated: 1798451879626
+    lastUpdated: 1798451888372
+  lab04b:
+    id: vszSco39
+    description: 04　Token、成本與方案額度 · lab04b-token-cost-limit
+    tags:
+      - IDIG
+      - practice
+    lastUpdated: 1798451892183
