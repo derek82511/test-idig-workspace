@@ -103,4 +103,11 @@ projects:
     tags:
       - IDIG
       - practice
-    lastUpdated: 1798452007202
+    lastUpdated: 1798452015823
+  lab10:
+    id: mEXT3ZDl
+    description: 10　Partner 與 Agent · lab10-partner-agent
+    tags:
+      - IDIG
+      - practice
+    lastUpdated: 1798452019975
