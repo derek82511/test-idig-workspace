@@ -1,0 +1,20 @@
+kind: LLMProxy
+apiVersion: api.ibm.com/v1
+metadata:
+  name: lab07-llm-failover
+  namespace: lab07
+  version: 1.0.0
+  domain: ai-platform
+  labels:
+    gatewayTypes:
+      - nano
+spec:
+  title: lab07-llm-failover
+  tlsClientProfile: lab-tls:1.0.0
+  providerDeployments:
+    - $ref: lab07:lab07-llmproviderdeployments:1.0.0
+  basePath: /lab07
+  plan:
+    $ref: lab07:lab07-plan:1.0.0
+  policy-sequence:
+    - $ref: lab07:lab07-freeflowpolicysequence:1.0.0

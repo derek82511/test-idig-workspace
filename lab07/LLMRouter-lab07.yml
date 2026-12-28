@@ -1,0 +1,21 @@
+kind: LLMRouter
+apiVersion: api.ibm.com/v1
+metadata:
+  name: lab07-llmrouter
+  namespace: lab07
+  version: 1.0.0
+  domain: ai-platform
+  labels:
+    gatewayTypes:
+      - nano
+spec:
+  models:
+    - name: lab-fast
+      targets:
+        - target: lab-provider.primary.lab-fast
+        - target: lab-provider.standby.lab-fast
+  strategy: roundRobin
+  numRetries: 1
+  allowedFails: 1
+  cooldownTimeSecs: 5
+  streaming: false

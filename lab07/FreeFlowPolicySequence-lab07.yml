@@ -1,0 +1,18 @@
+kind: FreeFlowPolicySequence
+apiVersion: api.ibm.com/v1
+metadata:
+  name: lab07-freeflowpolicysequence
+  namespace: lab07
+  version: 1.0.0
+  domain: ai-platform
+  labels:
+    gatewayTypes:
+      - nano
+spec:
+  main:
+    - $ref: lab07:lab07-extractidentity:1.0.0
+    - $ref: lab07:lab07-authenticate:1.0.0
+    - $ref: lab07:lab07-authorize:1.0.0
+    - $ref: lab07:lab07-llmrouter:1.0.0
+  monitoring:
+    $ref: lab07:lab07-telemetry:1.0.0
