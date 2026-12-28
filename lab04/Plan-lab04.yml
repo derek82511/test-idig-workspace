@@ -1,0 +1,12 @@
+kind: Plan
+apiVersion: api.ibm.com/v1
+metadata:
+  name: lab04-plan
+  namespace: lab04
+  version: 1.0.0
+  domain: ai-platform
+spec:
+  qos:
+    withQuota:
+      llm-router-token-weighted:
+        - $ref: lab04:lab04-quota:1.0.0

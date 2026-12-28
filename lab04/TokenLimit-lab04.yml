@@ -1,0 +1,19 @@
+kind: TokenLimit
+apiVersion: api.ibm.com/v1
+metadata:
+  name: lab04-tokenlimit
+  namespace: lab04
+  version: 1.0.0
+  domain: ai-platform
+  labels:
+    gatewayTypes:
+      - nano
+spec:
+  name: lab04-tokens
+  target: all
+  limits:
+    - name: per-minute
+      max: 25
+      intervalLen: 1
+      intervalUnit: minute
+      exceedAction: return429
