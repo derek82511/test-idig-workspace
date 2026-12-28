@@ -1,0 +1,19 @@
+kind: CostLimit
+apiVersion: api.ibm.com/v1
+metadata:
+  name: lab04b-costlimit
+  namespace: lab04b
+  version: 1.0.0
+  domain: ai-platform
+  labels:
+    gatewayTypes:
+      - nano
+spec:
+  name: lab04b-cost
+  target: all
+  limits:
+    - name: per-minute
+      max: 0.000025
+      intervalLen: 1
+      intervalUnit: minute
+      exceedAction: return429

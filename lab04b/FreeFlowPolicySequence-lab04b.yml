@@ -1,0 +1,19 @@
+kind: FreeFlowPolicySequence
+apiVersion: api.ibm.com/v1
+metadata:
+  name: lab04b-freeflowpolicysequence
+  namespace: lab04b
+  version: 1.0.0
+  domain: ai-platform
+  labels:
+    gatewayTypes:
+      - nano
+spec:
+  main:
+    - $ref: lab04b:lab04b-extractidentity:1.0.0
+    - $ref: lab04b:lab04b-authenticate:1.0.0
+    - $ref: lab04b:lab04b-authorize:1.0.0
+    - $ref: lab04b:lab04b-costlimit:1.0.0
+    - $ref: lab04b:lab04b-llmrouter:1.0.0
+  monitoring:
+    $ref: lab04b:lab04b-telemetry:1.0.0
