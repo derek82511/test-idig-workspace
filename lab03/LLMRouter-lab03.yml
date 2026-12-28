@@ -1,0 +1,20 @@
+kind: LLMRouter
+apiVersion: api.ibm.com/v1
+metadata:
+  name: lab03-llmrouter
+  namespace: lab03
+  version: 1.0.0
+  domain: ai-platform
+  labels:
+    gatewayTypes:
+      - nano
+spec:
+  models:
+    - name: lab-fast
+      targets:
+        - target: lab-provider.primary.lab-fast
+  strategy: simpleShuffle
+  numRetries: 3
+  allowedFails: 3
+  cooldownTimeSecs: 5
+  streaming: false

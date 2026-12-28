@@ -1,0 +1,13 @@
+kind: RequestSizeLimit
+apiVersion: api.ibm.com/v1
+metadata:
+  name: lab03-requestsizelimit
+  namespace: lab03
+  version: 1.0.0
+  domain: ai-platform
+  labels:
+    gatewayTypes:
+      - nano
+spec:
+  maxBodyBytes: 512
+  onSizeExceed: block

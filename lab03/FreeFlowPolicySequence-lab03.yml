@@ -1,0 +1,20 @@
+kind: FreeFlowPolicySequence
+apiVersion: api.ibm.com/v1
+metadata:
+  name: lab03-freeflowpolicysequence
+  namespace: lab03
+  version: 1.0.0
+  domain: ai-platform
+  labels:
+    gatewayTypes:
+      - nano
+spec:
+  main:
+    - $ref: lab03:lab03-extractidentity:1.0.0
+    - $ref: lab03:lab03-authenticate:1.0.0
+    - $ref: lab03:lab03-authorize:1.0.0
+    - $ref: lab03:lab03-requestsizelimit:1.0.0
+    - $ref: lab03:lab03-ratelimit:1.0.0
+    - $ref: lab03:lab03-llmrouter:1.0.0
+  monitoring:
+    $ref: lab03:lab03-telemetry:1.0.0

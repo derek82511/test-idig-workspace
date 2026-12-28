@@ -1,0 +1,19 @@
+kind: RateLimit
+apiVersion: api.ibm.com/v1
+metadata:
+  name: lab03-ratelimit
+  namespace: lab03
+  version: 1.0.0
+  domain: ai-platform
+  labels:
+    gatewayTypes:
+      - nano
+spec:
+  name: lab03-requests
+  target: all
+  limits:
+    - name: per-minute
+      max: 2
+      intervalLen: 1
+      intervalUnit: minute
+      exceedAction: return429
