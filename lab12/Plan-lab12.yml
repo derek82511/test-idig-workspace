@@ -1,0 +1,12 @@
+kind: Plan
+apiVersion: api.ibm.com/v1
+metadata:
+  name: lab12-plan
+  namespace: lab12
+  version: 1.0.0
+  domain: ai-platform
+spec:
+  qos:
+    withQuota:
+      llm-router-token-weighted:
+        - $ref: lab12:lab12-quota:1.0.0

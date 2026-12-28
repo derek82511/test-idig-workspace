@@ -1,0 +1,19 @@
+kind: FreeFlowPolicySequence
+apiVersion: api.ibm.com/v1
+metadata:
+  name: lab12-freeflowpolicysequence
+  namespace: lab12
+  version: 1.0.0
+  domain: ai-platform
+  labels:
+    gatewayTypes:
+      - nano
+spec:
+  main:
+    - $ref: lab12:lab12-extractidentity:1.0.0
+    - $ref: lab12:lab12-authenticate:1.0.0
+    - $ref: lab12:lab12-authorize:1.0.0
+    - $ref: lab12:lab12-delegation:1.0.0
+    - $ref: lab12:lab12-llmrouter:1.0.0
+  monitoring:
+    $ref: lab12:lab12-telemetry:1.0.0

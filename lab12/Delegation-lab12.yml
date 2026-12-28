@@ -1,0 +1,22 @@
+kind: Delegation
+apiVersion: api.ibm.com/v1
+metadata:
+  name: lab12-delegation
+  namespace: lab12
+  version: 1.0.0
+  domain: ai-platform
+  labels:
+    gatewayTypes:
+      - nano
+spec:
+  endpoint: https://practice-backend.idig.svc:8443/check
+  tlsClientProfile: lab-tls:1.0.0
+  timeoutMs: 2000
+  permittedEffects:
+    - pass
+    - block
+    - mutate
+    - audit
+  onError: fail_closed
+  envelope:
+    includeBody: true
