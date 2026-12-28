@@ -1,1 +1,8 @@
-projects: {}
+projects:
+  lab01:
+    id: 99fprHd0
+    description: 01　LLM Proxy、訂閱與 Analytics · lab01-llm-proxy
+    tags:
+      - IDIG
+      - practice
+    lastUpdated: 1798451826476
