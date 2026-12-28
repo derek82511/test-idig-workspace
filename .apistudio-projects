@@ -68,4 +68,11 @@ projects:
     tags:
       - IDIG
       - practice
-    lastUpdated: 1798451944694
+    lastUpdated: 1798451953408
+  lab06b:
+    id: Cqp2i13z
+    description: 06　規則與自適應模型路由 · lab06b-llm-routing
+    tags:
+      - IDIG
+      - practice
+    lastUpdated: 1798451957199
