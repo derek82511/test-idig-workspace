@@ -1,0 +1,19 @@
+kind: Telemetry
+apiVersion: api.ibm.com/v1
+metadata:
+  name: lab02-telemetry
+  namespace: lab02
+  version: 1.0.0
+  domain: ai-platform
+  labels:
+    gatewayTypes:
+      - nano
+spec:
+  verbosity:
+    - level: basic
+      onSuccessTrimTo: normal
+      inboundLevel: basic
+      outboundLevel: basic
+      operations:
+        - path: /chat/completions
+          method: POST
