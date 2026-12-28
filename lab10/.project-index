@@ -1,0 +1,129 @@
+{
+  "nodes": [
+    {
+      "id": "077cf2ea-7410-4f69-93b0-ee824f62c0f6:0",
+      "projectId": "mEXT3ZDl",
+      "filePath": "lab10/LLMProviderDeployments-lab10.yml",
+      "docIndex": 0,
+      "assetType": "resource",
+      "lastIndexed": 1798452024559,
+      "schemaVersion": 1,
+      "kind": "LLMProviderDeployments",
+      "name": "lab10-llmproviderdeployments",
+      "namespace": "lab10",
+      "version": "1.0.0",
+      "domain": "partner",
+      "contentHash": "2908c3317f122a8f"
+    },
+    {
+      "id": "504173cf-1fec-43fd-a43d-729c0288c515:0",
+      "projectId": "mEXT3ZDl",
+      "filePath": "lab10/FreeFlowPolicySequence-lab10.yml",
+      "docIndex": 0,
+      "assetType": "resource",
+      "lastIndexed": 1798452025327,
+      "schemaVersion": 1,
+      "kind": "FreeFlowPolicySequence",
+      "name": "lab10-freeflowpolicysequence",
+      "namespace": "lab10",
+      "version": "1.0.0",
+      "domain": "partner",
+      "contentHash": "11cd6cfa69349c6f"
+    },
+    {
+      "id": "87da7786-535a-4b96-930d-228d9fc93fbf:0",
+      "projectId": "mEXT3ZDl",
+      "filePath": "lab10/Agent-lab10.yml",
+      "docIndex": 0,
+      "assetType": "resource",
+      "lastIndexed": 1798452026464,
+      "schemaVersion": 1,
+      "kind": "Agent",
+      "name": "lab10-agent",
+      "namespace": "lab10",
+      "version": "1.0.0",
+      "domain": "partner",
+      "contentHash": "f100a7fe99b3c5f6"
+    },
+    {
+      "id": "aec66cf4-b815-45aa-8033-d3c37e276a9b:0",
+      "projectId": "mEXT3ZDl",
+      "filePath": "lab10/Telemetry-lab10.yml",
+      "docIndex": 0,
+      "assetType": "resource",
+      "lastIndexed": 1798452023305,
+      "schemaVersion": 1,
+      "kind": "Telemetry",
+      "name": "lab10-telemetry",
+      "namespace": "lab10",
+      "version": "1.0.0",
+      "domain": "partner",
+      "contentHash": "6da0758de7a3c88b"
+    },
+    {
+      "id": "ccedb7f5-61cf-42d6-b88b-bf2181c85a58:0",
+      "projectId": "mEXT3ZDl",
+      "filePath": "lab10/Partner-lab10.yml",
+      "docIndex": 0,
+      "assetType": "resource",
+      "lastIndexed": 1798452025913,
+      "schemaVersion": 1,
+      "kind": "Partner",
+      "name": "lab10-partner-agent",
+      "namespace": "lab10",
+      "version": "1.0.0",
+      "domain": "partner",
+      "contentHash": "43d82c429add2b1b"
+    }
+  ],
+  "edges": [
+    {
+      "id": "2a19b35c-3217-4044-b790-fb88a6a2c998",
+      "projectId": "mEXT3ZDl",
+      "sourceNodeId": "ccedb7f5-61cf-42d6-b88b-bf2181c85a58:0",
+      "targetNodeId": "504173cf-1fec-43fd-a43d-729c0288c515:0",
+      "targetRefType": "same-project",
+      "targetRefString": "lab10:lab10-freeflowpolicysequence:1.0.0",
+      "targetRefKind": "resource",
+      "isValid": true,
+      "createdAt": 1798452025917,
+      "lastValidated": 1798452025917
+    },
+    {
+      "id": "6653faff-a307-44bc-b52c-574a1d317ca5",
+      "projectId": "mEXT3ZDl",
+      "sourceNodeId": "ccedb7f5-61cf-42d6-b88b-bf2181c85a58:0",
+      "targetNodeId": "077cf2ea-7410-4f69-93b0-ee824f62c0f6:0",
+      "targetRefType": "same-project",
+      "targetRefString": "lab10:lab10-llmproviderdeployments:1.0.0",
+      "targetRefKind": "resource",
+      "isValid": true,
+      "createdAt": 1798452025917,
+      "lastValidated": 1798452025917
+    },
+    {
+      "id": "9fa11df8-a654-4d72-a8a0-2010262379e6",
+      "projectId": "mEXT3ZDl",
+      "sourceNodeId": "ccedb7f5-61cf-42d6-b88b-bf2181c85a58:0",
+      "targetNodeId": "87da7786-535a-4b96-930d-228d9fc93fbf:0",
+      "targetRefType": "same-project",
+      "targetRefString": "lab10:lab10-agent:1.0.0",
+      "targetRefKind": "resource",
+      "isValid": true,
+      "createdAt": 1798452025917,
+      "lastValidated": 1798452026466
+    },
+    {
+      "id": "e17dd4cb-f600-483c-b77b-ca6fca96e01d",
+      "projectId": "mEXT3ZDl",
+      "sourceNodeId": "504173cf-1fec-43fd-a43d-729c0288c515:0",
+      "targetNodeId": "aec66cf4-b815-45aa-8033-d3c37e276a9b:0",
+      "targetRefType": "same-project",
+      "targetRefString": "lab10:lab10-telemetry:1.0.0",
+      "targetRefKind": "resource",
+      "isValid": true,
+      "createdAt": 1798452025329,
+      "lastValidated": 1798452025329
+    }
+  ]
+}

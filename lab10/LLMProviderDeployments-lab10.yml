@@ -1,0 +1,24 @@
+kind: LLMProviderDeployments
+apiVersion: api.ibm.com/v1
+metadata:
+  name: lab10-llmproviderdeployments
+  namespace: lab10
+  version: 1.0.0
+  domain: partner
+spec:
+  name: lab-provider
+  provider: lab:lab-provider:1.0.0
+  credential:
+    byok:
+      header: x-api-key
+  tlsClientProfile: lab-tls:1.0.0
+  deployments:
+    - name: primary
+      models:
+        - providerModel: lab-fast
+          capabilities:
+            - chat
+          timeoutMs: 30000
+          pricing:
+            inputPerMillion: 1
+            outputPerMillion: 1

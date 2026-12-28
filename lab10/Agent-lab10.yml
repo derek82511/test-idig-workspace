@@ -1,0 +1,26 @@
+kind: Agent
+apiVersion: api.ibm.com/v1
+metadata:
+  name: lab10-agent
+  namespace: lab10
+  version: 1.0.0
+  domain: partner
+  labels:
+    scope: agent
+spec:
+  title: Lead
+  agentId: lead
+  policy-sequence:
+    $kind: FreeFlowPolicySequence
+    spec:
+      main:
+        - $kind: RateLimit
+          spec:
+            name: lab10-lead
+            limits:
+              - name: per-minute
+                max: 2
+                intervalLen: 1
+                intervalUnit: minute
+                exceedAction: return429
+          enabled: true

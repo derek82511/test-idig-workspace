@@ -1,0 +1,25 @@
+kind: Partner
+apiVersion: api.ibm.com/v1
+metadata:
+  name: lab10-partner-agent
+  namespace: lab10
+  version: 1.0.0
+  domain: partner
+spec:
+  partnerId: lab-support
+  title: lab10-partner-agent
+  basePath: /lab10
+  operations:
+    - createChatCompletion
+  policy-sequence:
+    $ref: lab10:lab10-freeflowpolicysequence:1.0.0
+  llmProviderDeployments:
+    - $ref: lab10:lab10-llmproviderdeployments:1.0.0
+  agents:
+    - $kind: Agent
+      enabled: true
+      spec:
+        title: Support
+        agentId: support
+    - $ref: lab10:lab10-agent:1.0.0
+      enabled: true

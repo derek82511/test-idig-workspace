@@ -1,0 +1,32 @@
+kind: FreeFlowPolicySequence
+apiVersion: api.ibm.com/v1
+metadata:
+  name: lab10-freeflowpolicysequence
+  namespace: lab10
+  version: 1.0.0
+  domain: partner
+  labels:
+    gatewayTypes:
+      - nano
+    scope: partner
+spec:
+  main:
+    - $kind: ToolCatalog
+      spec:
+        name: lab10-tools
+        enabled: true
+        allow:
+          - getRates
+        onViolation: reject
+      enabled: true
+    - $kind: LLMRouter
+      spec:
+        models:
+          - name: lab-fast
+            targets:
+              - target: lab-provider.primary.lab-fast
+        strategy: simpleShuffle
+      enabled: true
+  monitoring:
+    $kind: Telemetry
+    $ref: lab10:lab10-telemetry:1.0.0
