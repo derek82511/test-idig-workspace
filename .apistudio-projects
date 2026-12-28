@@ -40,4 +40,11 @@ projects:
     tags:
       - IDIG
       - practice
-    lastUpdated: 1798451892183
+    lastUpdated: 1798451901054
+  lab04c:
+    id: GrrF9ovp
+    description: 04　Token、成本與方案額度 · lab04c-token-cost-limit
+    tags:
+      - IDIG
+      - practice
+    lastUpdated: 1798451905082
