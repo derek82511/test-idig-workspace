@@ -1,0 +1,17 @@
+kind: ResponseCache
+apiVersion: api.ibm.com/v1
+metadata:
+  name: lab05-responsecache
+  namespace: lab05
+  version: 1.0.0
+  domain: ai-platform
+  labels:
+    gatewayTypes:
+      - nano
+spec:
+  name: lab05-exact
+  exact:
+    enabled: true
+    ttl:
+      seconds: 15
+  maxBodyBytes: 524288
