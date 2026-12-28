@@ -1,0 +1,20 @@
+kind: LLMProxy
+apiVersion: api.ibm.com/v1
+metadata:
+  name: lab01-llm-proxy
+  namespace: lab01
+  version: 1.0.0
+  domain: ai-platform
+  labels:
+    gatewayTypes:
+      - nano
+spec:
+  title: lab01-llm-proxy
+  tlsClientProfile: lab-tls:1.0.0
+  providerDeployments:
+    - $ref: lab01:lab01-llmproviderdeployments:1.0.0
+  basePath: /lab01
+  plan:
+    $ref: lab01:lab01-plan:1.0.0
+  policy-sequence:
+    - $ref: lab01:lab01-freeflowpolicysequence:1.0.0
