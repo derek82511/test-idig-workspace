@@ -54,4 +54,11 @@ projects:
     tags:
       - IDIG
       - practice
-    lastUpdated: 1798451917643
+    lastUpdated: 1798451926798
+  lab05b:
+    id: Nsbgjthl
+    description: 05　完全比對與語意快取 · lab05b-response-cache
+    tags:
+      - IDIG
+      - practice
+    lastUpdated: 1798451930759
