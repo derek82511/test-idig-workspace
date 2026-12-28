@@ -19,4 +19,11 @@ projects:
     tags:
       - IDIG
       - practice
-    lastUpdated: 1798451852958
+    lastUpdated: 1798451862157
+  lab03:
+    id: PO8nQc98
+    description: 03　請求大小與頻率 · lab03-rate-limit
+    tags:
+      - IDIG
+      - practice
+    lastUpdated: 1798451866284
