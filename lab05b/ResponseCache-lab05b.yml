@@ -1,0 +1,20 @@
+kind: ResponseCache
+apiVersion: api.ibm.com/v1
+metadata:
+  name: lab05b-responsecache
+  namespace: lab05b
+  version: 1.0.0
+  domain: ai-platform
+  labels:
+    gatewayTypes:
+      - nano
+spec:
+  name: lab05b-semantic
+  exact:
+    enabled: false
+  maxBodyBytes: 524288
+  semantic:
+    enabled: true
+    similarityThreshold: 0.9
+    embedding:
+      local: {}

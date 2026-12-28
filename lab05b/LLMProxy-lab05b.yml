@@ -1,0 +1,20 @@
+kind: LLMProxy
+apiVersion: api.ibm.com/v1
+metadata:
+  name: lab05b-response-cache
+  namespace: lab05b
+  version: 1.0.0
+  domain: ai-platform
+  labels:
+    gatewayTypes:
+      - nano
+spec:
+  title: lab05b-response-cache
+  tlsClientProfile: lab-tls:1.0.0
+  providerDeployments:
+    - $ref: lab05b:lab05b-llmproviderdeployments:1.0.0
+  basePath: /lab05b
+  plan:
+    $ref: lab05b:lab05b-plan:1.0.0
+  policy-sequence:
+    - $ref: lab05b:lab05b-freeflowpolicysequence:1.0.0

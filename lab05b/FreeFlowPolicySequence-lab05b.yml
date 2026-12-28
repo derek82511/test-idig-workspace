@@ -1,0 +1,19 @@
+kind: FreeFlowPolicySequence
+apiVersion: api.ibm.com/v1
+metadata:
+  name: lab05b-freeflowpolicysequence
+  namespace: lab05b
+  version: 1.0.0
+  domain: ai-platform
+  labels:
+    gatewayTypes:
+      - nano
+spec:
+  main:
+    - $ref: lab05b:lab05b-extractidentity:1.0.0
+    - $ref: lab05b:lab05b-authenticate:1.0.0
+    - $ref: lab05b:lab05b-authorize:1.0.0
+    - $ref: lab05b:lab05b-responsecache:1.0.0
+    - $ref: lab05b:lab05b-llmrouter:1.0.0
+  monitoring:
+    $ref: lab05b:lab05b-telemetry:1.0.0
