@@ -1,0 +1,17 @@
+kind: FreeFlowPolicySequence
+apiVersion: api.ibm.com/v1
+metadata:
+  name: lab08-freeflowpolicysequence
+  namespace: lab08
+  version: 1.0.0
+  domain: mcp
+  labels:
+    gatewayTypes:
+      - nano
+spec:
+  main:
+    - $ref: lab08:lab08-extractidentity:1.0.0
+    - $ref: lab08:lab08-authenticate:1.0.0
+    - $ref: lab08:lab08-invoke:1.0.0
+  monitoring:
+    $ref: lab08:lab08-telemetry:1.0.0

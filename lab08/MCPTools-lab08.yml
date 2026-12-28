@@ -1,0 +1,31 @@
+kind: MCPTools
+apiVersion: api.ibm.com/v1
+metadata:
+  name: lab08-mcptools
+  namespace: lab08
+  version: 1.0.0
+  domain: mcp
+spec:
+  tools:
+    - name: getRates
+      description: Get synthetic exchange rates
+      inputSchema:
+        type: object
+        properties: {}
+      title: Get synthetic exchange rates
+      x-api-binding:
+        operationPath: /rates
+        operationMethod: GET
+        api:
+          $path: ./practice-bank-spec.yml
+    - name: getBranch
+      description: Get synthetic branch
+      inputSchema:
+        type: object
+        properties: {}
+      title: Get synthetic branch
+      x-api-binding:
+        operationPath: /branch
+        operationMethod: GET
+        api:
+          $path: ./practice-bank-spec.yml

@@ -1,0 +1,17 @@
+kind: MCPServer
+apiVersion: api.ibm.com/v1
+metadata:
+  name: lab08-rest-to-mcp
+  namespace: lab08
+  version: 1.0.0
+  domain: mcp
+spec:
+  title: lab08-rest-to-mcp
+  protocolVersion: V2025_11_25
+  policy-sequence:
+    - $ref: lab08:lab08-freeflowpolicysequence:1.0.0
+  capabilities:
+    tools:
+      - $ref: lab08:lab08-mcptools:1.0.0
+  plans:
+    - $ref: lab08:lab08-plan:1.0.0

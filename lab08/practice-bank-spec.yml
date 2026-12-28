@@ -1,0 +1,37 @@
+openapi: 3.0.3
+info:
+  title: practice-bank
+  version: 1.0.0
+servers:
+  - url: https://practice-backend.idig.svc:8443
+paths:
+  /rates:
+    get:
+      operationId: getRates
+      summary: Get synthetic exchange rates
+      responses:
+        '200':
+          description: Rates
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  currency:
+                    type: string
+                  rate:
+                    type: number
+  /branch:
+    get:
+      operationId: getBranch
+      summary: Get synthetic branch
+      responses:
+        '200':
+          description: Branch
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  branch:
+                    type: string

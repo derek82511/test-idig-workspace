@@ -1,0 +1,12 @@
+kind: Plan
+apiVersion: api.ibm.com/v1
+metadata:
+  name: lab08-plan
+  namespace: lab08
+  version: 1.0.0
+  domain: mcp
+spec:
+  qos:
+    withQuota:
+      lab08-plan-9ubnp-limit:
+        - $ref: lab08:lab08-quota:1.0.0

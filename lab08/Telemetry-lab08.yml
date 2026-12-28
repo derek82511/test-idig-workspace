@@ -1,0 +1,11 @@
+kind: Telemetry
+apiVersion: api.ibm.com/v1
+metadata:
+  name: lab08-telemetry
+  namespace: lab08
+  version: 1.0.0
+  domain: mcp
+  labels:
+    gatewayTypes:
+      - nano
+spec: {}
