@@ -47,4 +47,11 @@ projects:
     tags:
       - IDIG
       - practice
-    lastUpdated: 1798451905082
+    lastUpdated: 1798451913598
+  lab05:
+    id: EaoV8lOT
+    description: 05　完全比對與語意快取 · lab05-response-cache
+    tags:
+      - IDIG
+      - practice
+    lastUpdated: 1798451917643
