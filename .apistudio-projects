@@ -96,4 +96,11 @@ projects:
     tags:
       - IDIG
       - practice
-    lastUpdated: 1798451993669
+    lastUpdated: 1798452003160
+  lab09:
+    id: GVkAbbTZ
+    description: 09　代理外部 MCP 服務 · lab09-external-mcp
+    tags:
+      - IDIG
+      - practice
+    lastUpdated: 1798452007202
